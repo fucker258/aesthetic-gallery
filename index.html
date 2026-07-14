@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美学画廊 · Aesthetic Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ========== 导航栏 ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">✦ 美学画廊</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#films" class="nav-link">经典电影</a></li>
+                <li><a href="#books" class="nav-link">经典文学</a></li>
+                <li><a href="#poetry" class="nav-link">诗歌</a></li>
+                <li><a href="#photography" class="nav-link">摄影</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">审美即修养</h1>
+            <p class="hero-subtitle">在影像、文字与光影之间，寻觅人类文明的至高美学</p>
+            <p class="hero-quote">"美是永恒的喜悦" — 约翰·济慈</p>
+            <div class="hero-scroll">
+                <span>向下探索</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 电影板块 ========== -->
+    <section class="section" id="films">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">经典电影</h2>
+            <p class="section-desc">那些在时光中沉淀为琥珀的光影杰作</p>
+        </div>
+        <div class="grid-container" id="filmsGrid">
+            <!-- 由 JS 动态渲染 -->
+        </div>
+    </section>
+
+    <div class="divider"><span>⋆ ˚ ｡ ⋆ ˚ ｡ ⋆</span></div>
+
+    <!-- ========== 文学板块 ========== -->
+    <section class="section" id="books">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">经典文学</h2>
+            <p class="section-desc">文字构筑的灵魂殿堂，跨越世纪的对话</p>
+        </div>
+        <div class="grid-container" id="booksGrid"></div>
+    </section>
+
+    <div class="divider"><span>⋆ ˚ ｡ ⋆ ˚ ｡ ⋆</span></div>
+
+    <!-- ========== 诗歌板块 ========== -->
+    <section class="section" id="poetry">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">诗歌</h2>
+            <p class="section-desc">语言最美妙的排列方式，灵魂的呼吸</p>
+        </div>
+        <div class="poetry-container" id="poetryContainer">
+            <!-- 由 JS 动态渲染 -->
+        </div>
+    </section>
+
+    <div class="divider"><span>⋆ ˚ ｡ ⋆ ˚ ｡ ⋆</span></div>
+
+    <!-- ========== 摄影板块 ========== -->
+    <section class="section" id="photography">
+        <div class="section-header">
+            <span class="section-number">04</span>
+            <h2 class="section-title">摄影</h2>
+            <p class="section-desc">光与影的叙事，瞬间即永恒</p>
+        </div>
+        <div class="photo-grid" id="photoGrid">
+            <!-- 由 JS 动态渲染 -->
+        </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-quote">"生活的目的，就是成为美本身。"</p>
+            <p class="footer-author">—— 奥斯卡·王尔德</p>
+            <p class="footer-copy">美学画廊 · 为每一个热爱灵魂而存在</p>
+        </div>
+    </footer>
+
+    <!-- ========== Modal ========== -->
+    <div class="modal" id="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
